@@ -53,14 +53,14 @@
     if (simTotalOut) {
       simTotalOut.textContent = price
         ? `Financiado estimado ${formatARS(total)} · Anticipo ${formatARS(price * (downPct / 100))}`
-        : "Ingresá un precio aproximado para estimar";
+        : "Ingresá el precio estimado del vehículo";
     }
 
     if (simWa) {
       const model = simModel?.value || "una moto";
       const msg = price
-        ? `Hola MTC Motos, quiero financiar ${model}. Precio aprox ${formatARS(price)}, anticipo ${downPct}%, en ${cuotas} cuotas (estimado ${formatARS(cuota)} c/u). ¿Me pasan el plan real solo con DNI?`
-        : `Hola MTC Motos, quiero consultar financiación solo con DNI para ${model} en ${cuotas} cuotas.`;
+        ? `Hola MTC Motos, quiero una cotización personalizada para ${model}. Precio estimado ${formatARS(price)}, anticipo ${downPct}%, en ${cuotas} cuotas (valor estimado ${formatARS(cuota)} c/u).`
+        : `Hola MTC Motos, quiero una cotización personalizada para ${model} en ${cuotas} cuotas.`;
       simWa.href = waLink(msg);
     }
   };
@@ -85,7 +85,7 @@
 
       if (!name || !phone) return;
 
-      const msg = `Hola MTC Motos, soy ${name}. Tel: ${phone}. Me interesa ${interest}${model ? ` — ${model}` : ""}. ¿Me ayudan con la financiación solo con DNI?`;
+      const msg = `Hola MTC Motos, soy ${name}. Teléfono: ${phone}. Motivo de consulta: ${interest}${model ? `. Modelo de interés: ${model}` : ""}.`;
       window.open(waLink(msg), "_blank", "noopener,noreferrer");
     });
   }
