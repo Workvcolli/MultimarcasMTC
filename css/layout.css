@@ -52,22 +52,14 @@
 .logo {
   position: relative;
   display: inline-flex;
-  align-items: baseline;
-  gap: 0.35rem;
+  align-items: center;
   z-index: 3;
 }
 
-.logo__mark {
-  font-size: 1.35rem;
-  font-weight: 800;
-  color: var(--white);
-}
-
-.logo__text {
-  font-size: 1.05rem;
-  font-weight: 700;
-  letter-spacing: 0.12em;
-  color: var(--orange);
+.logo img {
+  display: block;
+  height: 42px;
+  width: auto;
 }
 
 .nav {
@@ -175,6 +167,10 @@
 }
 
 @media (min-width: 1180px) {
+  .logo img {
+    height: 50px;
+  }
+
   .nav {
     display: flex;
     gap: clamp(0.7rem, 1.1vw, 1.25rem);
