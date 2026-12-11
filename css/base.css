@@ -63,6 +63,15 @@ p {
   color: var(--blue-400);
 }
 
+.section__title,
+.statement__text,
+.hero__brand,
+.dni__card h3,
+.used__panel h3,
+.service h3 {
+  text-transform: uppercase;
+}
+
 .section__title {
   font-size: clamp(2rem, 5vw, 3.4rem);
   margin-bottom: 0.85rem;
